@@ -73,3 +73,5 @@ Identificar as médias das avaliações de filmes na plataforma, com a moda em 3
 Comparar o desempenho de filmes específicos, como Toy Story e Jumanji, e observar a preferência do público por Toy Story.
 
 Destacar a predominância do idioma inglês no catálogo e a oportunidade de explorar novos nichos em outros idiomas para atrair um público mais diverso e expandir a base de usuários da Netflix.   
+
+sdads
